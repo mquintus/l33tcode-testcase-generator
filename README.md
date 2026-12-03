@@ -4,6 +4,7 @@ This is a community project. Do you have ideas how to generate better testcases?
 
 | Date       |   #  | Challenge Title          | Type                         | Code Link | Output |
 |------------|------|--------------------------|------------------------------|-----------|--------|
+| `2026-12-03` | [1203](https://www.leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Sort Items by Groups Respecting Dependencies | Depth-First Search | [/source/Generator1203.py](/source/Generator1203.py) | [/generated/1203_Sort_Items_by_Groups_Respecting_Dependencies.txt](/generated/1203_Sort_Items_by_Groups_Respecting_Dependencies.txt) |
 | `2026-12-02` | [1202](https://www.leetcode.com/problems/smallest-string-with-swaps/) | Smallest String With Swaps | Array | [/source/Generator1202.py](/source/Generator1202.py) | [/generated/1202_Smallest_String_With_Swaps.txt](/generated/1202_Smallest_String_With_Swaps.txt) |
 | `2026-12-01` | [1201](https://www.leetcode.com/problems/ugly-number-iii/) | Ugly Number III | Math | [/source/Generator1201.py](/source/Generator1201.py) | [/generated/1201_Ugly_Number_III.txt](/generated/1201_Ugly_Number_III.txt) |
 | `2026-11-30` | [1357](https://www.leetcode.com/problems/apply-discount-every-n-orders/) | Apply Discount Every n Orders | Array | [/source/Generator1357.py](/source/Generator1357.py) | [/generated/1357_Apply_Discount_Every_n_Orders.txt](/generated/1357_Apply_Discount_Every_n_Orders.txt) |
