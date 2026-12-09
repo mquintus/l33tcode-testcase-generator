@@ -4,6 +4,7 @@ This is a community project. Do you have ideas how to generate better testcases?
 
 | Date       |   #  | Challenge Title          | Type                         | Code Link | Output |
 |------------|------|--------------------------|------------------------------|-----------|--------|
+| `2026-12-09` | [2301](https://www.leetcode.com/problems/match-substring-after-replacement/) | Match Substring After Replacement | Array | [/source/Generator2301.py](/source/Generator2301.py) | [/generated/2301_Match_Substring_After_Replacement.txt](/generated/2301_Match_Substring_After_Replacement.txt) |
 | `2026-12-08` | [2256](https://www.leetcode.com/problems/minimum-average-difference/) | Minimum Average Difference | Array | [/source/Generator2256.py](/source/Generator2256.py) | [/generated/2256_Minimum_Average_Difference.txt](/generated/2256_Minimum_Average_Difference.txt) |
 | `2026-12-07` | [2086](https://www.leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Minimum Number of Food Buckets to Feed the Hamsters | String | [/source/Generator2086.py](/source/Generator2086.py) | [/generated/2086_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.txt](/generated/2086_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.txt) |
 | `2026-12-06` | [2097](https://www.leetcode.com/problems/valid-arrangement-of-pairs/) | Valid Arrangement of Pairs | Array | [/source/Generator2097.py](/source/Generator2097.py) | [/generated/2097_Valid_Arrangement_of_Pairs.txt](/generated/2097_Valid_Arrangement_of_Pairs.txt) |
