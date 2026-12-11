@@ -4,6 +4,7 @@ This is a community project. Do you have ideas how to generate better testcases?
 
 | Date       |   #  | Challenge Title          | Type                         | Code Link | Output |
 |------------|------|--------------------------|------------------------------|-----------|--------|
+| `2026-12-11` | [3983](https://www.leetcode.com/problems/subsequence-after-one-replacement/) | Subsequence After One Replacement | Two Pointers | [/source/Generator3983.py](/source/Generator3983.py) | [/generated/3983_Subsequence_After_One_Replacement.txt](/generated/3983_Subsequence_After_One_Replacement.txt) |
 | `2026-12-10` | [2295](https://www.leetcode.com/problems/replace-elements-in-an-array/) | Replace Elements in an Array | Array | [/source/Generator2295.py](/source/Generator2295.py) | [/generated/2295_Replace_Elements_in_an_Array.txt](/generated/2295_Replace_Elements_in_an_Array.txt) |
 | `2026-12-09` | [2301](https://www.leetcode.com/problems/match-substring-after-replacement/) | Match Substring After Replacement | Array | [/source/Generator2301.py](/source/Generator2301.py) | [/generated/2301_Match_Substring_After_Replacement.txt](/generated/2301_Match_Substring_After_Replacement.txt) |
 | `2026-12-08` | [2256](https://www.leetcode.com/problems/minimum-average-difference/) | Minimum Average Difference | Array | [/source/Generator2256.py](/source/Generator2256.py) | [/generated/2256_Minimum_Average_Difference.txt](/generated/2256_Minimum_Average_Difference.txt) |
