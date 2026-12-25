@@ -4,6 +4,7 @@ This is a community project. Do you have ideas how to generate better testcases?
 
 | Date       |   #  | Challenge Title          | Type                         | Code Link | Output |
 |------------|------|--------------------------|------------------------------|-----------|--------|
+| `2026-12-25` | [672](https://www.leetcode.com/problems/bulb-switcher-ii/) | Bulb Switcher II | Math | [/source/Generator672.py](/source/Generator672.py) | [/generated/672_Bulb_Switcher_II.txt](/generated/672_Bulb_Switcher_II.txt) |
 | `2026-12-24` | [319](https://www.leetcode.com/problems/bulb-switcher/) | Bulb Switcher | Math | [/source/Generator319.py](/source/Generator319.py) | [/generated/319_Bulb_Switcher.txt](/generated/319_Bulb_Switcher.txt) |
 | `2026-12-23` | [2262](https://www.leetcode.com/problems/total-appeal-of-a-string/) | Total Appeal of A String | Hash Table | [/source/Generator2262.py](/source/Generator2262.py) | [/generated/2262_Total_Appeal_of_A_String.txt](/generated/2262_Total_Appeal_of_A_String.txt) |
 | `2026-12-22` | [3545](https://www.leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Minimum Deletions for At Most K Distinct Characters | Hash Table | [/source/Generator3545.py](/source/Generator3545.py) | [/generated/3545_Minimum_Deletions_for_At_Most_K_Distinct_Characters.txt](/generated/3545_Minimum_Deletions_for_At_Most_K_Distinct_Characters.txt) |
