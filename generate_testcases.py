@@ -1311,6 +1311,7 @@ def main(challenge_id=-1):
         2262,
         319,
         672,
+        3842,
         # insert next challenge here
     ]
     if int(challenge_id) == -1:
@@ -6592,6 +6593,10 @@ def main(challenge_id=-1):
     if int(challenge_id) == 672:
         from source import Generator672
         tests = Generator672.generate()
+
+    if int(challenge_id) == 3842:
+        from source import Generator3842
+        tests = Generator3842.generate()
 
     # insert next challenge import here
 
