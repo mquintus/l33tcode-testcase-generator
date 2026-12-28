@@ -4,6 +4,7 @@ This is a community project. Do you have ideas how to generate better testcases?
 
 | Date       |   #  | Challenge Title          | Type                         | Code Link | Output |
 |------------|------|--------------------------|------------------------------|-----------|--------|
+| `2026-12-28` | [3964](https://www.leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Minimum Lights to Illuminate a Road | Array | [/source/Generator3964.py](/source/Generator3964.py) | [/generated/3964_Minimum_Lights_to_Illuminate_a_Road.txt](/generated/3964_Minimum_Lights_to_Illuminate_a_Road.txt) |
 | `2026-12-27` | [3894](https://www.leetcode.com/problems/traffic-signal-color/) | Traffic Signal Color | Math | [/source/Generator3894.py](/source/Generator3894.py) | [/generated/3894_Traffic_Signal_Color.txt](/generated/3894_Traffic_Signal_Color.txt) |
 | `2026-12-26` | [3842](https://www.leetcode.com/problems/toggle-light-bulbs/) | Toggle Light Bulbs | Array | [/source/Generator3842.py](/source/Generator3842.py) | [/generated/3842_Toggle_Light_Bulbs.txt](/generated/3842_Toggle_Light_Bulbs.txt) |
 | `2026-12-25` | [672](https://www.leetcode.com/problems/bulb-switcher-ii/) | Bulb Switcher II | Math | [/source/Generator672.py](/source/Generator672.py) | [/generated/672_Bulb_Switcher_II.txt](/generated/672_Bulb_Switcher_II.txt) |
