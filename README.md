@@ -4,6 +4,7 @@ This is a community project. Do you have ideas how to generate better testcases?
 
 | Date       |   #  | Challenge Title          | Type                         | Code Link | Output |
 |------------|------|--------------------------|------------------------------|-----------|--------|
+| `2027-01-01` | [278](https://www.leetcode.com/problems/first-bad-version/) | First Bad Version | Binary Search | [/source/Generator278.py](/source/Generator278.py) | [/generated/278_First_Bad_Version.txt](/generated/278_First_Bad_Version.txt) |
 | `2026-12-31` | [1791](https://www.leetcode.com/problems/find-center-of-star-graph/) | Find Center of Star Graph | Graph Theory | [/source/Generator1791.py](/source/Generator1791.py) | [/generated/1791_Find_Center_of_Star_Graph.txt](/generated/1791_Find_Center_of_Star_Graph.txt) |
 | `2026-12-30` | [2053](https://www.leetcode.com/problems/kth-distinct-string-in-an-array/) | Kth Distinct String in an Array | Array | [/source/Generator2053.py](/source/Generator2053.py) | [/generated/2053_Kth_Distinct_String_in_an_Array.txt](/generated/2053_Kth_Distinct_String_in_an_Array.txt) |
 | `2026-12-29` | [3530](https://www.leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Maximum Profit from Valid Topological Order in DAG | Array | [/source/Generator3530.py](/source/Generator3530.py) | [/generated/3530_Maximum_Profit_from_Valid_Topological_Order_in_DAG.txt](/generated/3530_Maximum_Profit_from_Valid_Topological_Order_in_DAG.txt) |
